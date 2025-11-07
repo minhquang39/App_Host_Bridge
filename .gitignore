@@ -1,0 +1,77 @@
+# Visual Studio / .NET
+.vs/
+.vscode/
+*.code-workspace
+
+# Build outputs
+bin/
+obj/
+out/
+artifacts/
+publish/
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.userprefs
+*.pidb
+*.svclog
+
+# Rider
+.idea/
+*.sln.iml
+
+# ReSharper
+_ReSharper*/
+*.DotSettings.user
+
+# NuGet
+packages/
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Entity Framework
+*.dbmdl
+*.dbproj.user
+
+# Test results
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# Logs
+*.log
+
+# OS generated
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Coverage / profiling
+coverage/
+*.prof
+*.trace
+
+# VS publish folder
+PublishProfiles/
+*.Publish.xml
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# Node/npm build artifacts (if present)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Optional: ignore user secrets file
+secrets.json

@@ -1,0 +1,8 @@
+{
+  "name": "com.example.m3u8downloader",
+  "version": "1.0.0",
+  "description": "Native host for the M3U8 downloader extension",
+  "path": "D:\\Virgo\\sync\\Apphost\\publish\\M3U8NativeHost.exe",
+  "type": "stdio",
+  "allowed_origins": ["chrome-extension://cmmefiikhfeaklaccbhkkelbapabhffc/"]
+}
